@@ -1,0 +1,28 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# logs & env
+*.log
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# misc
+*.tsbuildinfo
+*.db
+*.db-journal
